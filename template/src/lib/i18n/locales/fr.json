@@ -1,0 +1,124 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "clear": "Effacer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "close": "Fermer",
+    "open": "Ouvrir",
+    "yes": "Oui",
+    "no": "Non"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "contact": "Contact",
+    "dashboard": "Tableau de bord",
+    "components": "Composants",
+    "signIn": "Se connecter",
+    "signUp": "S'inscrire",
+    "signOut": "Se déconnecter"
+  },
+  "pages": {
+    "home": {
+      "title": "Bienvenue dans votre application Next.js",
+      "description": "Une application moderne full-stack construite avec Next.js, TypeScript et Tailwind CSS.",
+      "getStarted": "Commencer",
+      "learnMore": "En savoir plus"
+    },
+    "about": {
+      "title": "À propos de nous",
+      "description": "Nous sommes une entreprise technologique moderne axée sur la construction de solutions innovantes qui font la différence.",
+      "mission": "Notre Mission",
+      "missionText": "Autonomiser les entreprises et les individus grâce à des solutions technologiques de pointe qui sont puissantes et faciles à utiliser.",
+      "vision": "Notre Vision",
+      "visionText": "Être le fournisseur leader de solutions technologiques innovantes qui transforment la façon dont les gens travaillent et vivent."
+    },
+    "contact": {
+      "title": "Contactez-nous",
+      "description": "Nous aimerions avoir de vos nouvelles. Envoyez-nous un message et nous vous répondrons dès que possible.",
+      "name": "Nom",
+      "email": "E-mail",
+      "subject": "Sujet",
+      "message": "Message",
+      "sendMessage": "Envoyer le message",
+      "contactInfo": "Informations de contact",
+      "businessHours": "Heures d'ouverture"
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "description": "Bienvenue sur votre tableau de bord. Ici, vous pouvez gérer votre compte et consulter vos données.",
+      "totalUsers": "Total des utilisateurs",
+      "revenue": "Revenus",
+      "orders": "Commandes",
+      "recentActivity": "Activité récente"
+    },
+    "auth": {
+      "login": {
+        "title": "Connectez-vous à votre compte",
+        "email": "Adresse e-mail",
+        "password": "Mot de passe",
+        "rememberMe": "Se souvenir de moi",
+        "forgotPassword": "Mot de passe oublié ?",
+        "signIn": "Se connecter",
+        "noAccount": "Vous n'avez pas de compte ?",
+        "signUp": "S'inscrire"
+      },
+      "signup": {
+        "title": "Créez votre compte",
+        "name": "Nom complet",
+        "email": "Adresse e-mail",
+        "password": "Mot de passe",
+        "confirmPassword": "Confirmer le mot de passe",
+        "agreeTerms": "J'accepte les Conditions de service et la Politique de confidentialité",
+        "createAccount": "Créer un compte",
+        "haveAccount": "Vous avez déjà un compte ?",
+        "signIn": "Se connecter"
+      }
+    },
+    "error": {
+      "404": {
+        "title": "Page non trouvée",
+        "description": "Désolé, nous n'avons pas pu trouver la page que vous recherchez.",
+        "goHome": "Aller à l'accueil",
+        "goBack": "Retour"
+      },
+      "500": {
+        "title": "Quelque chose s'est mal passé !",
+        "description": "Nous avons rencontré une erreur inattendue. Veuillez réessayer ou contacter le support si le problème persiste.",
+        "tryAgain": "Réessayer",
+        "refreshPage": "Actualiser la page"
+      }
+    }
+  },
+  "components": {
+    "emptyState": {
+      "noData": "Aucune donnée disponible",
+      "noDataDescription": "Il n'y a aucun élément à afficher pour le moment.",
+      "noResults": "Aucun résultat trouvé",
+      "noResultsDescription": "Essayez d'ajuster vos termes de recherche.",
+      "refresh": "Actualiser"
+    },
+    "loading": {
+      "loading": "Chargement...",
+      "pleaseWait": "Veuillez patienter pendant que nous chargeons le contenu."
+    },
+    "toast": {
+      "success": "Succès !",
+      "error": "Erreur !",
+      "warning": "Avertissement !",
+      "info": "Information"
+    }
+  }
+}

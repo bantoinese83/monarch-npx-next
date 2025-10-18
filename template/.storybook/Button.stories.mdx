@@ -1,0 +1,100 @@
+import { Meta, Story, Canvas, Controls, Description } from '@storybook/blocks';
+import * as ButtonStories from '../src/components/ui/Button.stories';
+
+<Meta of={ButtonStories} />
+
+# Button Component
+
+The Button component is a versatile UI element that provides different variants and sizes for various use cases.
+
+## Features
+
+- **Multiple Variants**: Default, secondary, destructive, outline, ghost, and link
+- **Different Sizes**: Small, medium, and large
+- **Accessibility**: Proper ARIA attributes and keyboard navigation
+- **Loading States**: Built-in loading state support
+- **Icon Support**: Easy integration with icons
+
+## Usage
+
+```tsx
+import { Button } from '@/components/ui/Button';
+
+// Basic usage
+<Button>Click me</Button>
+
+// With variant
+<Button variant="destructive">Delete</Button>
+
+// With size
+<Button size="lg">Large Button</Button>
+
+// With icon
+<Button>
+  <Icon className="mr-2 h-4 w-4" />
+  Button with Icon
+</Button>
+```
+
+## Variants
+
+<Canvas of={ButtonStories.Default} />
+
+The default variant provides a solid background with good contrast.
+
+<Canvas of={ButtonStories.Secondary} />
+
+Secondary variant offers a subtle alternative to the primary button.
+
+<Canvas of={ButtonStories.Destructive} />
+
+Destructive variant is used for dangerous actions like delete operations.
+
+<Canvas of={ButtonStories.Outline} />
+
+Outline variant provides a border-only style for secondary actions.
+
+<Canvas of={ButtonStories.Ghost} />
+
+Ghost variant is minimal and blends with the background.
+
+<Canvas of={ButtonStories.Link} />
+
+Link variant appears as a text link but functions as a button.
+
+## Sizes
+
+<Canvas of={ButtonStories.Small} />
+
+Small size is perfect for compact interfaces.
+
+<Canvas of={ButtonStories.Large} />
+
+Large size provides better touch targets for mobile devices.
+
+## States
+
+<Canvas of={ButtonStories.Disabled} />
+
+Disabled state prevents interaction and provides visual feedback.
+
+<Canvas of={ButtonStories.Loading} />
+
+Loading state shows progress and prevents multiple submissions.
+
+## Accessibility
+
+The Button component includes proper accessibility features:
+
+- **Keyboard Navigation**: Can be focused and activated with keyboard
+- **Screen Reader Support**: Proper ARIA labels and descriptions
+- **Focus Management**: Clear focus indicators
+- **Color Contrast**: Meets WCAG guidelines
+
+## Best Practices
+
+1. **Use appropriate variants** for different actions
+2. **Provide clear labels** for screen readers
+3. **Use loading states** for async operations
+4. **Group related buttons** logically
+5. **Ensure sufficient spacing** between buttons

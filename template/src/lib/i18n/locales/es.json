@@ -1,0 +1,124 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "clear": "Limpiar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "close": "Cerrar",
+    "open": "Abrir",
+    "yes": "Sí",
+    "no": "No"
+  },
+  "navigation": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "dashboard": "Panel",
+    "components": "Componentes",
+    "signIn": "Iniciar Sesión",
+    "signUp": "Registrarse",
+    "signOut": "Cerrar Sesión"
+  },
+  "pages": {
+    "home": {
+      "title": "Bienvenido a tu aplicación Next.js",
+      "description": "Una aplicación moderna de pila completa construida con Next.js, TypeScript y Tailwind CSS.",
+      "getStarted": "Comenzar",
+      "learnMore": "Saber más"
+    },
+    "about": {
+      "title": "Acerca de Nosotros",
+      "description": "Somos una empresa de tecnología moderna enfocada en construir soluciones innovadoras que marquen la diferencia.",
+      "mission": "Nuestra Misión",
+      "missionText": "Empoderar a empresas e individuos a través de soluciones tecnológicas de vanguardia que sean poderosas y fáciles de usar.",
+      "vision": "Nuestra Visión",
+      "visionText": "Ser el proveedor líder de soluciones tecnológicas innovadoras que transformen la forma en que las personas trabajan y viven."
+    },
+    "contact": {
+      "title": "Contáctanos",
+      "description": "Nos encantaría saber de ti. Envíanos un mensaje y te responderemos lo antes posible.",
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "subject": "Asunto",
+      "message": "Mensaje",
+      "sendMessage": "Enviar Mensaje",
+      "contactInfo": "Información de Contacto",
+      "businessHours": "Horario de Atención"
+    },
+    "dashboard": {
+      "title": "Panel de Control",
+      "description": "Bienvenido a tu panel de control. Aquí puedes gestionar tu cuenta y ver tus datos.",
+      "totalUsers": "Total de Usuarios",
+      "revenue": "Ingresos",
+      "orders": "Pedidos",
+      "recentActivity": "Actividad Reciente"
+    },
+    "auth": {
+      "login": {
+        "title": "Inicia sesión en tu cuenta",
+        "email": "Dirección de correo electrónico",
+        "password": "Contraseña",
+        "rememberMe": "Recordarme",
+        "forgotPassword": "¿Olvidaste tu contraseña?",
+        "signIn": "Iniciar sesión",
+        "noAccount": "¿No tienes una cuenta?",
+        "signUp": "Regístrate"
+      },
+      "signup": {
+        "title": "Crea tu cuenta",
+        "name": "Nombre completo",
+        "email": "Dirección de correo electrónico",
+        "password": "Contraseña",
+        "confirmPassword": "Confirmar contraseña",
+        "agreeTerms": "Acepto los Términos de Servicio y la Política de Privacidad",
+        "createAccount": "Crear cuenta",
+        "haveAccount": "¿Ya tienes una cuenta?",
+        "signIn": "Iniciar sesión"
+      }
+    },
+    "error": {
+      "404": {
+        "title": "Página No Encontrada",
+        "description": "Lo sentimos, no pudimos encontrar la página que buscas.",
+        "goHome": "Ir al Inicio",
+        "goBack": "Volver"
+      },
+      "500": {
+        "title": "¡Algo salió mal!",
+        "description": "Encontramos un error inesperado. Por favor, inténtalo de nuevo o contacta al soporte si el problema persiste.",
+        "tryAgain": "Intentar de Nuevo",
+        "refreshPage": "Actualizar Página"
+      }
+    }
+  },
+  "components": {
+    "emptyState": {
+      "noData": "No hay datos disponibles",
+      "noDataDescription": "No hay elementos para mostrar en este momento.",
+      "noResults": "No se encontraron resultados",
+      "noResultsDescription": "Intenta ajustar tus términos de búsqueda.",
+      "refresh": "Actualizar"
+    },
+    "loading": {
+      "loading": "Cargando...",
+      "pleaseWait": "Por favor espera mientras cargamos el contenido."
+    },
+    "toast": {
+      "success": "¡Éxito!",
+      "error": "¡Error!",
+      "warning": "¡Advertencia!",
+      "info": "Información"
+    }
+  }
+}
